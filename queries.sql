@@ -1,6 +1,6 @@
 -- ============================================================================
 -- SNEAKER ANALYTICS SQL QUERIES - 10,000 RECORDS
--- Muhammad Shahzad - Application Code: 362
+-- Muhammad Shahzad -
 -- ============================================================================
 
 -- Query 1: Top 20 Selling Models by Profit
